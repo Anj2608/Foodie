@@ -1,0 +1,193 @@
+[
+  {
+    "name": "Hotel Alcor",
+    "address": "Ramdas Bhatta, Bistupur, Jamshedpur",
+    "rating": 4.7,
+    "image": "./h1.jpg"
+  },
+  {
+    "name": "The Sonnet",
+    "address": "Inner Circle Road, Bistupur, Jamshedpur",
+    "rating": 4.6,
+    "image": "./h2.jpg"
+  },
+  {
+    "name": "Ramada Jamshedpur",
+    "address": "Golmuri, Jamshedpur",
+    "rating": 4.5,
+    "image": "./h3.jpeg"
+  },
+  {
+    "name": "Fortune Park Centre Point",
+    "address": "Bistupur, Jamshedpur",
+    "rating": 4.6,
+    "image": "./h4.jpg"
+  },
+  {
+    "name": "Hotel Ganga Regency",
+    "address": "Dimna Road, Mango, Jamshedpur",
+    "rating": 4.3,
+    "image": "./h5.jpg"
+  },
+  {
+    "name": "Hotel Yellow Tree",
+    "address": "Bistupur, Jamshedpur",
+    "rating": 4.2,
+    "image": "./h6.webp"
+  },
+  {
+    "name": "Hotel Jiva",
+    "address": "Bistupur, Jamshedpur",
+    "rating": 4.4,
+    "image": "./h7.avif"
+  },
+  {
+    "name": "Boulevard Hotel",
+    "address": "Bistupur Main Road, Jamshedpur",
+    "rating": 4.1,
+    "image": "./h1.jpg"
+  },
+  {
+    "name": "Hotel Darshan",
+    "address": "Sakchi, Jamshedpur",
+    "rating": 4.0,
+    "image": "./h2.jpg"
+  },
+  {
+    "name": "Hotel Ganga International",
+    "address": "Sakchi, Jamshedpur",
+    "rating": 3.9,
+    "image": "./h3.jpeg"
+  },
+  {
+    "name": "Hotel Ashoka Inn",
+    "address": "Bistupur, Jamshedpur",
+    "rating": 4.2,
+    "image": "./h4.jpg"
+  },
+  {
+    "name": "Hotel Evergreen",
+    "address": "Sakchi, Jamshedpur",
+    "rating": 3.8,
+    "image": "./h5.jpg"
+  },
+  {
+    "name": "Hotel Sagar",
+    "address": "Mango, Jamshedpur",
+    "rating": 3.7,
+    "image": "./h6.webp"
+  },
+  {
+    "name": "Hotel Siddhartha",
+    "address": "Station Road, Jamshedpur",
+    "rating": 3.9,
+    "image": "./h1.jpg"
+  },
+  {
+    "name": "Hotel Landmark",
+    "address": "Sakchi, Jamshedpur",
+    "rating": 4.0,
+    "image": "./h7.avif"
+  },
+  {
+    "name": "Hotel Castle Inn",
+    "address": "Bistupur, Jamshedpur",
+    "rating": 4.1,
+    "image": "./h2.jpg"
+  },
+  {
+    "name": "Hotel Rishabh",
+    "address": "Sakchi, Jamshedpur",
+    "rating": 3.9,
+    "image": "./h3.jpeg"
+  },
+  {
+    "name": "Hotel Fortune Inn",
+    "address": "Adityapur, Jamshedpur",
+    "rating": 4.0,
+    "image": " ./h4.jpg "
+  },
+  {
+    "name": "Hotel Yashwee International",
+    "address": "Sakchi, Jamshedpur",
+    "rating": 4.2,
+    "image": "./h5.jpg"
+  },
+  {
+    "name": "Hotel Adityapur Residency",
+    "address": "Adityapur, Jamshedpur",
+    "rating": 3.8,
+    "image": "./h1.jpg"
+  },
+  {
+    "name": "Hotel Blue Diamond",
+    "address": "Sakchi, Jamshedpur",
+    "rating": 3.9,
+    "image": "./h6.webp"
+  },
+  {
+    "name": "Hotel Embassy",
+    "address": "Sakchi, Jamshedpur",
+    "rating": 4.0,
+    "image": "./h7.avif"
+  },
+  {
+    "name": "Hotel Crystal Residency",
+    "address": "Bistupur, Jamshedpur",
+    "rating": 4.3,
+    "image": "./h1.jpg"
+  },
+  {
+    "name": "Hotel Shivani International",
+    "address": "Golmuri, Jamshedpur",
+    "rating": 4.1,
+    "image": "./h2.jpg"
+  },
+  {
+    "name": "Hotel Rajhans",
+    "address": "Bistupur, Jamshedpur",
+    "rating": 3.8,
+    "image": "./h3.jpeg" },
+  {
+    "name": "Hotel Maharaja",
+    "address": "Station Road, Jamshedpur",
+    "rating": 3.9,
+    "image": "./h4.jpg"
+  },
+  {
+    "name": "Hotel Prince",
+    "address": "Sakchi, Jamshedpur",
+    "rating": 3.7,
+    "image": "./h5.jpg"
+  },
+  {
+    "name": "Hotel Crown",
+    "address": "Bistupur, Jamshedpur",
+    "rating": 4.0,
+    "image": "./h1.jpg"
+  },
+  {
+    "name": "Hotel Midtown",
+    "address": "Sakchi, Jamshedpur",
+    "rating": 3.8,
+    "image": "./h6.webp"
+  },
+  {
+    "name": "Hotel Palash",
+    "address": "Golmuri, Jamshedpur",
+    "rating": 3.9,
+    "image": "./h7.avif"
+  },
+  {
+    "name": "Hotel Greenpark",
+    "address": "Mango, Jamshedpur",
+    "rating": 4.1,
+    "image": "./h1.jpg"
+  },
+  {
+    "name": "Hotel Hill View",
+    "address": "Sonari, Jamshedpur",
+    "rating": 4.2,
+    "image": "./h3.jpeg"
+  }
+]
